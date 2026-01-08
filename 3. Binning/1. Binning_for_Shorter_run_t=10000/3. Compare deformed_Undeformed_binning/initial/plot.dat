@@ -1,0 +1,10 @@
+set boxwidth 1.0 relative
+set title "Initial binning" font "Helvetica, 16"
+set xrange [-1:13]
+set yrange [35000:90000]
+set xlabel "Radius of the orbit" font "Helvetica, 14"
+set ylabel "Number of Particles" font "Helvetica, 14"
+set style data histograms
+set style fill solid border
+set style histogram cluster
+plot 'deinitial_bin.dat' using 2:xticlabels(1) lc 'magenta' title 'Deformed spacetime-Initial binning', 'uninitial_bin.dat' using 2:xticlabels(1) lc 'cyan' title 'Undeformed spacetime-Initial binning'

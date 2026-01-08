@@ -1,0 +1,10 @@
+set boxwidth 1.0 relative
+set title "For t = 10000" font "Helvetica, 16"
+set xrange [-1:12.5]
+set yrange [35000:90000]
+set xlabel "Radius of the orbit" font "Helvetica, 14"
+set ylabel "Number of Particles" font "Helvetica, 14"
+set style data histograms
+set style fill solid border
+set style histogram cluster
+plot 'definal_bin.dat' using 2:xticlabels(1) lc 'magenta' title 'Deformed spacetime-Final binning', 'unfinal_bin.dat' using 2:xticlabels(1) lc 'cyan' title 'Undeformed spacetime-Final binning'

@@ -1,0 +1,7 @@
+set title "Undeformed Initial binning" font "Helvetica, 16"
+set xrange [0:14]
+set yrange [35000:90000]
+set xlabel "Radius of the orbit" font "Helvetica, 14"
+set ylabel "Number of Particles" font "Helvetica, 14"
+plot 'uninitial_bin.dat' using 1:2 with boxes title "Undeformed-Initial binning"
+!plot 'unfinal_bin.dat' using 1:2 with boxes title "Undeformed-Final binning"
